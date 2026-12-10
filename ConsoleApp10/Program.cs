@@ -83,37 +83,66 @@
 
             #region Question 3
 
-          /*  DeliveryCenter center = new DeliveryCenter("Cairo Center");
+            /*  DeliveryCenter center = new DeliveryCenter("Cairo Center");
 
-            center.AddShipment(standard);
-            center.AddShipment(express);
-            center.AddShipment(international);
+              center.AddShipment(standard);
+              center.AddShipment(express);
+              center.AddShipment(international);
 
-            center.PrintAllShipments();
+              center.PrintAllShipments();
 
-            // Search by Tracking Code
-            Shipment? found = center["SH002"];
+              // Search by Tracking Code
+              Shipment? found = center["SH002"];
 
-            if (found != null)
+              if (found != null)
+              {
+                  Console.WriteLine("Shipment Found");
+                  found.PrintShipment();
+              }
+
+              // Remove Shipment
+              if (center.RemoveShipment("SH002"))
+              {
+                  Console.WriteLine("Shipment Removed Successfully");
+              }
+              else
+              {
+                  Console.WriteLine("Shipment Not Found");
+              }
+
+              // Print Remaining Shipments
+              Console.WriteLine("Remaining Shipments:");
+
+              center.PrintAllShipments();*/
+
+            #endregion
+
+            #region Question 4
+
+            /*
+             Inheritance Relationship (IS-A):
+
+             Shipment is the parent class.
+
+             StandardShipment inherits from Shipment.
+             ExpressShipment inherits from Shipment.
+             InternationalShipment inherits from Shipment.
+
+             Inheritance allows code reusability
+             and reduces code duplication.
+            */
+
+           /*Shipment[] shipmentTypes = new Shipment[3];
+
+            shipmentTypes[0] = standard;
+            shipmentTypes[1] = express;
+            shipmentTypes[2] = international;
+
+            foreach (Shipment shipment in shipmentTypes)
             {
-                Console.WriteLine("Shipment Found");
-                found.PrintShipment();
-            }
-
-            // Remove Shipment
-            if (center.RemoveShipment("SH002"))
-            {
-                Console.WriteLine("Shipment Removed Successfully");
-            }
-            else
-            {
-                Console.WriteLine("Shipment Not Found");
-            }
-
-            // Print Remaining Shipments
-            Console.WriteLine("Remaining Shipments:");
-
-            center.PrintAllShipments();*/
+                shipment.PrintShipment();
+                Console.WriteLine("----------------------");
+            }*/
 
             #endregion
         }
