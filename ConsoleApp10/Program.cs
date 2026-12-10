@@ -31,6 +31,55 @@
              and extend.
             */
             #endregion
+
+
+            #region Question 2 (theoritcal)
+            /*
+             A) Which class is the parent class?
+             Answer: Shipment.
+
+             B) Which class is the child class?
+             Answer: ExpressShipment.
+
+             C) What members are inherited by ExpressShipment?
+             Answer: TrackingCode property.
+
+             D) Why is inheritance better than duplicating
+                the same code in multiple classes?
+
+             Answer:
+             Inheritance allows code reusability,
+             reduces code duplication, improves maintainability,
+             and makes the application easier to extend.
+            */
+            #endregion
+
+            #region Question2
+           /* DeliveryAddress address = new DeliveryAddress(
+    "Cairo", "Nasr City");
+
+            // Standard Shipment
+            StandardShipment standard = new StandardShipment(
+                "SH001", "Laptop", 3, 80, address);
+
+            standard.PrintShipment();
+
+            Console.WriteLine("----------------------");
+
+            // Express Shipment
+            ExpressShipment express = new ExpressShipment(
+                "SH002", "Mobile Phone", 2, 60, address, 30);
+
+            express.PrintShipment();
+
+            Console.WriteLine("----------------------");
+
+            // International Shipment
+            InternationalShipment international = new InternationalShipment(
+                "SH003", "Television", 8, 120, address, "Germany", 100);
+
+            international.PrintShipment();*/
+            #endregion
         }
     }
 }
