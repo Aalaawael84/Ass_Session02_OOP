@@ -55,30 +55,66 @@
             #endregion
 
             #region Question2
-           /* DeliveryAddress address = new DeliveryAddress(
-    "Cairo", "Nasr City");
+            /* DeliveryAddress address = new DeliveryAddress(
+     "Cairo", "Nasr City");
 
-            // Standard Shipment
-            StandardShipment standard = new StandardShipment(
-                "SH001", "Laptop", 3, 80, address);
+             // Standard Shipment
+             StandardShipment standard = new StandardShipment(
+                 "SH001", "Laptop", 3, 80, address);
 
-            standard.PrintShipment();
+             standard.PrintShipment();
 
-            Console.WriteLine("----------------------");
+             Console.WriteLine("----------------------");
 
-            // Express Shipment
-            ExpressShipment express = new ExpressShipment(
-                "SH002", "Mobile Phone", 2, 60, address, 30);
+             // Express Shipment
+             ExpressShipment express = new ExpressShipment(
+                 "SH002", "Mobile Phone", 2, 60, address, 30);
 
-            express.PrintShipment();
+             express.PrintShipment();
 
-            Console.WriteLine("----------------------");
+             Console.WriteLine("----------------------");
 
-            // International Shipment
-            InternationalShipment international = new InternationalShipment(
-                "SH003", "Television", 8, 120, address, "Germany", 100);
+             // International Shipment
+             InternationalShipment international = new InternationalShipment(
+                 "SH003", "Television", 8, 120, address, "Germany", 100);
 
-            international.PrintShipment();*/
+             international.PrintShipment();*/
+            #endregion
+
+            #region Question 3
+
+          /*  DeliveryCenter center = new DeliveryCenter("Cairo Center");
+
+            center.AddShipment(standard);
+            center.AddShipment(express);
+            center.AddShipment(international);
+
+            center.PrintAllShipments();
+
+            // Search by Tracking Code
+            Shipment? found = center["SH002"];
+
+            if (found != null)
+            {
+                Console.WriteLine("Shipment Found");
+                found.PrintShipment();
+            }
+
+            // Remove Shipment
+            if (center.RemoveShipment("SH002"))
+            {
+                Console.WriteLine("Shipment Removed Successfully");
+            }
+            else
+            {
+                Console.WriteLine("Shipment Not Found");
+            }
+
+            // Print Remaining Shipments
+            Console.WriteLine("Remaining Shipments:");
+
+            center.PrintAllShipments();*/
+
             #endregion
         }
     }
